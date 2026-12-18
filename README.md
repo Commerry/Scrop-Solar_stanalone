@@ -4,7 +4,9 @@ Full-screen solar dashboard for Smart Solar Corporation. It shows live solar pro
 revenue of one plant group from the SCORP API.
 
 Exported on 2026-12-18 from the Raspberry Pi that ran the latest version (10.1.100.65).
-The Pi holds only the built page, so `web/` is the build output; the page source is not part of this export.
+`web/` is the built page as it ran on the Pi. `source/` is the full source (page, data service, deploy
+scripts), recovered on 2026-12-18 from Claude Code's history on the PC that wrote it. Building
+`source/frontend` gives files identical byte for byte to `web/`.
 
 | Folder | What it is | Installed to |
 |---|---|---|
@@ -40,3 +42,13 @@ sudo bash /opt/solar-dashboard/renew-token.sh
 systemctl status solar-dashboard-api nginx
 curl -s http://localhost/api/dashboard/live | head -c 300
 ```
+
+## Build the page from source
+
+```bash
+cd source/frontend
+npm ci
+VITE_API_BASE=/api/dashboard npx vite build   # output in dist/, identical to web/
+```
+
+Copy `dist/` over `web/` to ship a change, then run `sudo bash deploy/install.sh` on the screen machine.

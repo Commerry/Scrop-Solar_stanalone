@@ -1,0 +1,21 @@
+{
+  "name": "solar-energy-dashboard",
+  "version": "1.0.0",
+  "description": "Energy Management System Dashboard",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "echarts": "^5.4.3",
+    "gsap": "^3.12.5",
+    "three": "^0.160.1",
+    "vue": "^3.5.45"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.3",
+    "vite": "^5.0.12"
+  }
+}

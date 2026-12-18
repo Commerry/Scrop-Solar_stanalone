@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 12 168 180" role="img"><title>Standard coal</title><defs>
+<linearGradient id="side" x1="0" x2="1"><stop offset="0" stop-color="#061a5c"/><stop offset=".5" stop-color="#1446c8"/><stop offset="1" stop-color="#061a5c"/></linearGradient>
+<radialGradient id="face" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2f7bff"/><stop offset=".7" stop-color="#1a4fe0"/><stop offset="1" stop-color="#0c2f9e"/></radialGradient>
+<radialGradient id="face2" cx=".5" cy=".45" r=".55"><stop offset="0" stop-color="#8fd6ff"/><stop offset=".45" stop-color="#3a8cff"/><stop offset="1" stop-color="#1446d8"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6cbcff"/><stop offset=".5" stop-color="#2468f0"/><stop offset="1" stop-color="#0c34b0"/></linearGradient>
+<linearGradient id="cone" x1="0" x2="1"><stop offset="0" stop-color="#a6e0ff"/><stop offset=".48" stop-color="#3d8cff"/><stop offset=".52" stop-color="#1a52d8"/><stop offset="1" stop-color="#0b2f9a"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6fd8ff" stop-opacity=".6"/><stop offset="1" stop-color="#6fd8ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="medal" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#9fdcff"/><stop offset="1" stop-color="#1e5fe6"/></radialGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs><ellipse cx="100" cy="160" rx="90" ry="26" fill="#1a6bff" opacity=".45" filter="url(#soft)"/>
+<path d="M22 150v16a78 22 0 0 0 156 0v-16z" fill="url(#side)"/>
+<path d="M22 166a78 22 0 0 0 156 0" fill="none" stroke="#3f8cff" stroke-width="1.5" opacity=".7"/>
+<ellipse cx="100" cy="150" rx="78" ry="22" fill="url(#face)"/>
+<ellipse cx="100" cy="150" rx="78" ry="22" fill="none" stroke="#9fe0ff" stroke-width="2" filter="url(#glow)"/>
+<ellipse cx="100" cy="150" rx="66" ry="18" fill="none" stroke="#6fc4ff" stroke-width="1.2" opacity=".75" filter="url(#glow)"/>
+<path d="M50 140v8a50 14 0 0 0 100 0v-8z" fill="url(#side)"/>
+<ellipse cx="100" cy="140" rx="50" ry="14" fill="url(#face2)"/>
+<ellipse cx="100" cy="140" rx="50" ry="14" fill="none" stroke="#d6f4ff" stroke-width="2" filter="url(#glow)"/>
+<ellipse cx="100" cy="140" rx="37" ry="10" fill="none" stroke="#bfeaff" stroke-width="1" opacity=".7"/>
+<g fill="#fff"><circle cx="38" cy="157" r="1.1" opacity=".8"/><circle cx="160" cy="146" r="1.3" opacity=".9"/><circle cx="70" cy="164" r=".9" opacity=".7"/><circle cx="134" cy="163" r="1" opacity=".8"/><circle cx="112" cy="168" r=".8" opacity=".6"/></g><g fill="#e6f8ff"><path d="M30 60l1.6 4.4 4.4 1.6-4.4 1.6-1.6 4.4-1.6-4.4-4.4-1.6 4.4-1.6z" opacity=".85"/><circle cx="168" cy="44" r="1.6" opacity=".8"/><circle cx="160" cy="96" r="1.1" opacity=".7"/><circle cx="40" cy="104" r="1.2" opacity=".6"/></g><polygon points="60,86 70,78 150,78 140,86" fill="#0a2a80" stroke="#8fd0ff" stroke-width="1.4"/>
+<g stroke="#a9dcff" stroke-width="1.2" stroke-linejoin="round">
+<polygon points="66,86 74,66 90,60 100,72 96,86" fill="#123a9c"/><polygon points="74,66 90,60 86,72" fill="#4a8eff"/>
+<polygon points="90,86 100,58 118,52 130,66 124,86" fill="#0f3290"/><polygon points="100,58 118,52 112,66" fill="#6aaaff"/><polygon points="112,66 118,52 130,66" fill="#2a64d8"/>
+<polygon points="118,86 126,70 140,68 146,80 140,86" fill="#123a9c"/><polygon points="126,70 140,68 134,76" fill="#4a8eff"/>
+</g>
+<polygon points="140,86 150,78 141,118 130,126" fill="#0d36b0" stroke="#8fd0ff" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="60,86 140,86 130,126 70,126" fill="url(#glass)" stroke="#cfefff" stroke-width="2.4" stroke-linejoin="round" filter="url(#glow)"/>
+<polygon points="62,87 100,87 84,125 71,125" fill="#fff" opacity=".14"/>
+<path d="M64 100h73M67.5 113h66" stroke="#dff4ff" stroke-width="2" opacity=".6"/>
+<path d="M60 86h80" stroke="#fff" stroke-width="2.6" stroke-linecap="round" filter="url(#glow)"/>
+<g stroke="#cfefff" stroke-width="2.4" stroke-linejoin="round" filter="url(#glow)"><circle cx="82" cy="130" r="9.5" fill="#0b2a8a"/><circle cx="118" cy="130" r="9.5" fill="#0b2a8a"/></g>
+<circle cx="82" cy="130" r="3.4" fill="#dff4ff"/><circle cx="118" cy="130" r="3.4" fill="#dff4ff"/></svg>

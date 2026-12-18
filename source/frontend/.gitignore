@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.DS_Store
+*.log
+.vite
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
