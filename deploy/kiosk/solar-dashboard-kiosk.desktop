@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Solar dashboard (full screen)
+Exec=/usr/local/bin/solar-dashboard-kiosk
+X-GNOME-Autostart-enabled=true
+NoDisplay=true

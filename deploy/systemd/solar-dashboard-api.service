@@ -1,0 +1,20 @@
+[Unit]
+Description=Solar dashboard data service (SCORP API to dashboard)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/solar-dashboard/dashboard_api.py
+EnvironmentFile=/etc/solar-dashboard/api.env
+Environment=LISTEN=127.0.0.1:3001 CACHE_DIR=/var/cache/solar-dashboard-api DASHBOARD_API_ENV=/dev/null PYTHONUNBUFFERED=1
+DynamicUser=yes
+CacheDirectory=solar-dashboard-api
+Restart=always
+RestartSec=5
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

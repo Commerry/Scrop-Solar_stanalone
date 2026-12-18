@@ -1,0 +1,29 @@
+# Dashboard screen (deploy/kiosk.sh): never blank, dim, lock or sleep; nothing pops up over it
+[org/gnome/desktop/session]
+idle-delay=uint32 0
+
+[org/gnome/desktop/screensaver]
+lock-enabled=false
+idle-activation-enabled=false
+ubuntu-lock-on-suspend=false
+
+[org/gnome/desktop/lockdown]
+disable-lock-screen=true
+
+[org/gnome/settings-daemon/plugins/power]
+sleep-inactive-ac-type='nothing'
+sleep-inactive-battery-type='nothing'
+idle-dim=false
+
+[org/gnome/desktop/notifications]
+show-banners=false
+
+[org/gnome/desktop/interface]
+enable-hot-corners=false
+
+[org/gnome/shell]
+welcome-dialog-last-shown-version='999'
+
+[com/ubuntu/update-notifier]
+no-show-notifications=true
+regular-auto-launch-interval=3650

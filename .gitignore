@@ -1,0 +1,5 @@
+api.env
+*.env
+!deploy/api.env.example
+cache/
+__pycache__/

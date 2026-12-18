@@ -1,0 +1,33 @@
+#!/bin/bash
+# Opens the dashboard full screen and opens it again whenever Chromium closes (a crash, a snap
+# update, Alt+F4). Started at login by ~/.config/autostart/solar-dashboard-kiosk.desktop
+# (deploy/kiosk.sh). Settings: /etc/solar-dashboard/kiosk.conf, read again at every start
+settings() {
+  URL=http://localhost/
+  FLAGS=
+  if [ -r /etc/solar-dashboard/kiosk.conf ]; then . /etc/solar-dashboard/kiosk.conf; fi
+}
+settings
+BROWSER=$(command -v chromium || command -v chromium-browser || echo /snap/bin/chromium)
+PROFILE="$HOME/snap/chromium/common/solar-dashboard-kiosk"
+mkdir -p "$PROFILE"
+# at boot the web server may still be starting: wait for it (up to 2 minutes)
+for _ in $(seq 1 60); do
+  python3 -c "import sys, urllib.request; urllib.request.urlopen(sys.argv[1], timeout=3)" "$URL" 2>/dev/null && break
+  sleep 2
+done
+while true; do
+  settings
+  # after a power cut Chromium would offer to restore the last session: record a clean exit
+  PREFS="$PROFILE/Default/Preferences"
+  [ -f "$PREFS" ] && sed -i -e 's/"exited_cleanly":false/"exited_cleanly":true/' \
+    -e 's/"exit_type":"[A-Za-z]*"/"exit_type":"Normal"/' "$PREFS"
+  # shellcheck disable=SC2086
+  "$BROWSER" --kiosk --user-data-dir="$PROFILE" --ozone-platform-hint=auto \
+    --noerrdialogs --disable-infobars --no-first-run --no-default-browser-check \
+    --password-store=basic --disable-session-crashed-bubble --hide-crash-restore-bubble \
+    --disable-features=Translate,MediaRouter --disable-component-update \
+    --check-for-update-interval=31536000 --overscroll-history-navigation=0 --disable-pinch \
+    $FLAGS "$URL"
+  sleep 3
+done
